@@ -1,0 +1,84 @@
+.home{
+   background-image: url(nathan-dumlao-zUNs99PGDg0-unsplash.jpg);
+    object-fit: contain;
+    object-position: center;
+}
+h1{
+    color: rgb(8, 8, 0);
+    
+}
+h2{
+    color: rgb(8, 8, 0);
+}
+h3{
+    color: rgb(8, 8, 0);
+}
+.nav-links{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.nav-links a {
+    display:block;
+    color: rgb(8, 8, 0);
+    padding: 14px 20px;
+    text-decoration: none;
+}
+.nav-links a:hover{
+    background-color: whitesmoke;
+    color: black;
+}
+.container{
+    padding: 2rem;
+}
+.slider-wrapper{
+    position: relative;
+    max-width: 48rem;
+    margin: 0 auto;
+}
+.slider{
+    display: flex;
+    aspect-ratio: 16/9;
+    overflow-x: auto;
+    scroll-snap-type:x mandatory;
+    scroll-behavior: smooth;
+    box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
+    border-radius: 0.5rem;
+}
+.slider img{
+    flex: 1 0 100%;
+    scroll-snap-align: start;
+    object-fit: cover;
+}
+.slider-nav{
+    display: flex;
+    column-gap: 1rem;
+    position: absolute;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+.slider-nav a{
+    width: 0.5rem0;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity: 0.75;
+    transition: opacity ease 250ms;
+}
+.slider-nav a: :hover {
+    opacity: 1;
+}
+.container{display: flex; padding: 20px;}
+.products{flex: 2; display: grid; gap: 20px;}
+.product-card{background: #fff; padding: 15px; text-align: center;}
+.product-card button{background: #007bff; color: antiquewhite;padding: 10px;cursor: pointer;}
+.cart{flex: 1; background: #fff; padding: 20px;margin-left: 20px;}
+#cart-total{font-weight: bold;color: #28a745;}
+@media(max-widith: 768px){
+    .container{flex-direction: column;}
+    .cart{margin-left: 0;}
+}
